@@ -3,7 +3,7 @@
 
 package:
   name: r-mantar
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 1237c20756e60ba4785fca708ad05b1b0d0f2b5521fceb6624a0248cb5886172
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
